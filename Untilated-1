@@ -1,0 +1,22 @@
+
+
+SMTP Gmail
+
+
+manage your google account => security
+
+hostname = smtp.gmail.com
+
+port = 487
+
+
+username = ayman812001@gmail.com
+
+
+
+password = xdlfmkznigzbbzul
+
+---------------------------
+
+php artisan vendor:publish tag=laravel-mail
+
